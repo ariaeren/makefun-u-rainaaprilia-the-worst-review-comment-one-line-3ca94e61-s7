@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the single review-comment line for the judge gate (1-160 UTF-8 chars)."""
+"""Write the one-line review comment to entry.txt (deterministic, gate: 1-160 chars)."""
 import os
 
 LINE = "3rd 'fix', 4th rollback: the bug lists you as a dependency; prod runs you both."
