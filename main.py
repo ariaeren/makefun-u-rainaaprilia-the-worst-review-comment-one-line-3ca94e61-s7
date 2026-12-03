@@ -2,10 +2,7 @@
 """Write the single review-comment line for the judge gate (1-160 UTF-8 chars)."""
 import os
 
-LINE = (
-    "Third 'fix' this sprint, fourth rollback: the bug now lists you "
-    "as a direct dependency, and prod has installed you both."
-)
+LINE = "3rd 'fix', 4th rollback: the bug lists you as a dependency; prod runs you both."
 
 
 def main() -> None:
