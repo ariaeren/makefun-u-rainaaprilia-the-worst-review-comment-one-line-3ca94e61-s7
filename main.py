@@ -2,7 +2,7 @@
 """Write the one-line review comment to entry.txt (deterministic, gate: 1-160 chars)."""
 import os
 
-LINE = "3rd 'fix', 4th rollback: the bug lists you as a dependency; prod runs you both."
+LINE = "4th 'fix', 3rd rollback: the bug is your direct dependency now; prod installed you both."
 
 
 def main() -> None:
